@@ -1,0 +1,15 @@
+{
+  "name": "Biofireplaces Ireland",
+  "short_name": "Biofireplaces",
+  "description": "Original BiofireplacesGMT bio fireplaces in Ireland. Prices on request.",
+  "lang": "en",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#141110",
+  "theme_color": "#141110",
+  "icons": [
+    {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}
+  ]
+}
